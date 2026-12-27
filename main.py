@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """Smoke Detector Restaurant Review — a make.fun bounty entry.
 
-Prints a single-line restaurant review written by a kitchen smoke
-detector, and writes the same line to /output/entry.txt.
+The joke: a kitchen smoke detector reviews the restaurant it hangs in,
+rating the ambiance, service, and cuisine from its own point of view.
+
+Behaviour (kept intentionally minimal for the bounty runner):
+- Prints the one-line review (ENTRY) to stdout.
+- Writes the same line, plus a trailing newline, to /output/entry.txt,
+  creating the /output directory first if it does not already exist.
 """
 
 import os
